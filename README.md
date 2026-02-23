@@ -1,16 +1,10 @@
 # weather_application
 
-A new Flutter project.
+A modern, responsive Weather Application built using **Flutter**. This app fetches real-time weather data from a Rest API and manages the state efficiently using the **Cubit** (part of the Bloc library).
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Features
+* **Real-time Data:** Fetches current weather, temperature, and conditions using OpenWeatherMap API (or your chosen API).
+* **State Management:** Implements **Cubit** for a lightweight and predictable state management flow.
+* **Search Functionality:** Search for weather by city name.
+* **UI/UX:** Clean and minimal design with dynamic backgrounds based on weather status.
+* **Error Handling:** Graceful handling of network issues or invalid city names.
